@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ajouter un utilisateur - Réseau social</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <strong>Réseau social</strong>
+        <a href="index.html">Utilisateurs</a>
+        <a href="ajouter.html">Ajouter</a>
+    </nav>
+
+    <main>
+        <h1>Ajouter un utilisateur</h1>
+        <p id="message" role="status"></p>
+
+        <form id="formulaire" class="carte">
+            <label for="nom">Nom</label>
+            <input id="nom" required>
+
+            <label for="type">Type</label>
+            <select id="type">
+                <option value="standard">Standard</option>
+                <option value="premium">Premium</option>
+            </select>
+
+            <div id="zoneMax" hidden>
+                <label for="maxAmis">Nombre maximum d'amis</label>
+                <input id="maxAmis" type="number" min="1" max="1000" value="5" required>
+            </div>
+
+            <button>Ajouter</button>
+        </form>
+    </main>
+
+    <script src="commun.js"></script>
+    <script src="ajouter.js"></script>
+</body>
+</html>
